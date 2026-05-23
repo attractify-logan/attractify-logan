@@ -10,13 +10,13 @@
 
 🤖 **AI Integration** — Production AI applications, not just prompts. Built BlogSplitter (7.5K LOC, 159 tests, multi-model routing), automated content pipelines, AI citation tracking, and LLM-powered workflows.
 
-🔌 **IoT & Reverse Engineering** — Decompiled APKs, decoded proprietary protocols, and built [open-source monitoring tools](https://github.com/attractify-logan/pecron-monitor) for hardware that had none. If it has an API (or doesn't), I'll figure it out.
+🔌 **IoT & Reverse Engineering** — Decompiled APKs, decoded proprietary protocols, and built [open-source monitoring tools](https://github.com/Attractify-Marketing/pecron-monitor) for hardware that had none. If it has an API (or doesn't), I'll figure it out.
 
 ## Recent Projects
 
 | Project | What It Does |
 |---------|-------------|
-| [Pecron Monitor](https://github.com/attractify-logan/pecron-monitor) | Open-source tool to monitor and control Pecron power stations from a Raspberry Pi. Reverse-engineered cloud API, MQTT, Home Assistant integration. |
+| [Pecron Monitor](https://github.com/Attractify-Marketing/pecron-monitor) | Open-source tool to monitor and control Pecron power stations from a Raspberry Pi. Reverse-engineered cloud API, MQTT, Home Assistant integration. |
 | **BlogSplitter** | AI content platform — transforms video transcripts into SEO-optimized blog posts. FastAPI + Next.js, multi-model LLM routing. |
 | **AI Citation Tracker** | Tracks client visibility across ChatGPT, Perplexity, and Gemini. Multi-platform scanning at ~$1/mo vs $200–400/mo SaaS tools. |
 
